@@ -123,7 +123,7 @@ Key tools work in any chat without adding the bot. Just type `@mikusya_ai` in th
 | :---: | :---: |
 | <img width="494" height="914" alt="image" src="https://github.com/user-attachments/assets/2776ee87-0b39-4746-8bd7-7cde2d67aff9" /> | https://github.com/user-attachments/assets/8c79d32c-6daf-4ff4-a8ba-cf39fc5b8bee |
 | **Media Core** | **Custom Chat Roles** |
-| <img width="526" height="824" alt="image" src="https://github.com/user-attachments/assets/e11da7b0-dc0e-4a28-8c93-c71ba35a24f1" /> | <img width="540" height="425" alt="image" src="https://github.com/user-attachments/assets/59d2b763-3f01-4083-84e7-c71ba35a24f1" /> |
+| <img width="526" height="824" alt="image" src="https://github.com/user-attachments/assets/024a12ee-eceb-47eb-8a4c-1d342a20afa8" /> | <img width="540" height="425" alt="image" src="https://github.com/user-attachments/assets/59d2b763-3f01-4083-84e7-c71ba35a24f1" /> |
 
 ---
 
